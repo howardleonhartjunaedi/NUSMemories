@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NUS Winter Camp Memories</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.min.js" } }</script>
+</head>
+<body>
+<h1 class="unseen">NUS Winter Camp Memories 2026, Group 3</h1>
+<canvas id="scene" tabindex="0" aria-label="A winter night made of particles, where a Christmas tree is built step by step. Press Space for each step, hold Space to move it on slowly, use the arrow keys to turn the tree, the left and right arrow keys to move along the gallery, Escape to go back, E for the ending and R to restart."></canvas>
+<button id="start" type="button">Start</button>
+<div id="picture"></div>
+<div id="labels" aria-hidden="true"></div>
+<p id="spoken" class="unseen" aria-live="polite"></p>
+<button id="earlier" class="arrow" type="button" aria-label="Previous picture"><svg viewBox="0 0 24 60" aria-hidden="true"><path d="M19 6 5 30l14 24"/></svg></button>
+<button id="later" class="arrow" type="button" aria-label="Next picture"><svg viewBox="0 0 24 60" aria-hidden="true"><path d="M5 6l14 24L5 54"/></svg></button>
+<button id="sound" type="button" hidden>Sound on</button>
+<button id="leave" type="button">End the tour</button>
+<section id="ending" inert><p class="unseen read"></p><p class="made"></p><button id="restart" type="button">Restart</button></section>
+<div id="camera" hidden aria-label="Camera view. Drag to move it."><video muted playsinline></video><canvas width="320" height="240"></canvas><p></p><select aria-label="Choose the camera" hidden></select></div>
+<div id="pointer" aria-hidden="true"></div>
+<p id="hint" role="status"></p>
+<p id="message">Loading</p>
+<pre id="stats" hidden></pre>
+<script>
+// If the page cannot start, fetch every file again, once. If that does not help either, say so and do not stay on "Loading".
+(() => {
+  const failed = (e) => {
+    if (document.body.classList.contains('ready') || (e.target && e.target !== window && e.target.tagName !== 'SCRIPT')) return;
+    let tried = true; try { tried = Date.now() - Number(sessionStorage.getItem('renewed') || 0) < 60000; sessionStorage.setItem('renewed', Date.now()); } catch { /* private window */ }
+    if (!tried) location.replace('open.html' + location.search);
+    else if (document.getElementById('message').textContent === 'Loading') document.getElementById('message').textContent = 'The page could not start. Close this window and open it again.';
+  };
+  addEventListener('error', failed, true); addEventListener('unhandledrejection', failed);
+})();
+</script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

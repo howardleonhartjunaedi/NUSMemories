@@ -1,0 +1,132 @@
+{
+  "title": "NUS Winter Camp Memories",
+  "group": "Group 3",
+  "year": "2026",
+  "music": null,
+  "memories": [
+    {
+      "id": "01",
+      "type": "photo",
+      "src": null,
+      "title": "Title 01",
+      "date": "",
+      "description": "A short line about this memory.",
+      "alt": ""
+    },
+    {
+      "id": "02",
+      "type": "photo",
+      "src": null,
+      "title": "Title 02",
+      "date": "",
+      "description": "A short line about this memory.",
+      "alt": ""
+    },
+    {
+      "id": "03",
+      "type": "photo",
+      "src": null,
+      "title": "Title 03",
+      "date": "",
+      "description": "A short line about this memory.",
+      "alt": ""
+    },
+    {
+      "id": "04",
+      "type": "photo",
+      "src": null,
+      "title": "Title 04",
+      "date": "",
+      "description": "A short line about this memory.",
+      "alt": ""
+    },
+    {
+      "id": "05",
+      "type": "photo",
+      "src": null,
+      "title": "Title 05",
+      "date": "",
+      "description": "A short line about this memory.",
+      "alt": ""
+    },
+    {
+      "id": "06",
+      "type": "photo",
+      "src": null,
+      "title": "Title 06",
+      "date": "",
+      "description": "A short line about this memory.",
+      "alt": ""
+    },
+    {
+      "id": "07",
+      "type": "photo",
+      "src": null,
+      "title": "Title 07",
+      "date": "",
+      "description": "A short line about this memory.",
+      "alt": ""
+    },
+    {
+      "id": "08",
+      "type": "photo",
+      "src": null,
+      "title": "Title 08",
+      "date": "",
+      "description": "A short line about this memory.",
+      "alt": ""
+    },
+    {
+      "id": "09",
+      "type": "photo",
+      "src": null,
+      "title": "Title 09",
+      "date": "",
+      "description": "A short line about this memory.",
+      "alt": ""
+    },
+    {
+      "id": "10",
+      "type": "video",
+      "src": null,
+      "poster": null,
+      "title": "Title 10",
+      "date": "",
+      "description": "A short line about this memory.",
+      "alt": ""
+    },
+    {
+      "id": "11",
+      "type": "video",
+      "src": null,
+      "poster": null,
+      "title": "Title 11",
+      "date": "",
+      "description": "A short line about this memory.",
+      "alt": ""
+    },
+    {
+      "id": "12",
+      "type": "video",
+      "src": null,
+      "poster": null,
+      "title": "Title 12",
+      "date": "",
+      "description": "A short line about this memory.",
+      "alt": ""
+    }
+  ],
+  "thanks": "Thank you, Group 3. Hope we can meet again.",
+  "names": [
+    "Howard Leonhart Junaedi",
+    "Yu-An Huang",
+    "Sharron Symphony Caesarico",
+    "Esha Nair",
+    "Qiu Xiangting",
+    "Qiu Zebin"
+  ],
+  "madeBy": [
+    "Howie",
+    "Anny"
+  ]
+}

@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>NUS Winter Camp Memories</title><link rel="icon" href="data:,">
+<style>html { height: 100%; background: #070c16; }</style></head>
+<body><script type="module">
+// Opens the website with the newest files. Browsers may keep old ones for hours, and old and new mixed together do not start.
+// Every file of ours is fetched again, following the imports from main.js. The big files in vendor/ never change, so they are left alone.
+const seen = new Set();
+async function renew(url) {
+  if (seen.has(url.pathname)) return; seen.add(url.pathname);
+  const text = await (await fetch(url, { cache: 'reload' })).text();
+  if (url.pathname.endsWith('.js')) await Promise.all([...text.matchAll(/(?:from|import\(|import|new URL\()\s*['"](\.{1,2}\/[^'"]+\.js)['"]/g)].map((m) => new URL(m[1], url)).filter((u) => !u.pathname.includes('/vendor/')).map(renew));
+}
+const at = (path) => new URL(path, location.href), go = at('./' + location.search);
+await Promise.race([Promise.allSettled([renew(go), renew(at('./')), renew(at('js/main.js')), renew(at('css/style.css')), renew(at('css/tune.css'))]), new Promise((r) => setTimeout(r, 8000))]);
+location.replace(go);
+</script></body></html>
