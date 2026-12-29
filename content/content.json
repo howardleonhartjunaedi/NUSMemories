@@ -13,170 +13,322 @@
     {
       "id": "02",
       "type": "photo",
-      "src": "content/media/photo-06bfb373e2d4.jpg",
+      "src": "content/media/photo-2dca12b632f7.jpg",
       "alt": "Photo 2 from the winter camp"
     },
     {
       "id": "03",
       "type": "photo",
-      "src": "content/media/photo-da586fdeea0a.jpg",
+      "src": "content/media/photo-a7dca6e9c978.jpg",
       "alt": "Photo 3 from the winter camp"
     },
     {
       "id": "04",
-      "type": "video",
-      "src": "content/media/video-6239d3a2313e.mp4",
-      "poster": "content/media/video-6239d3a2313e.jpg",
-      "sound": true,
-      "alt": "Video 4 from the winter camp"
+      "type": "photo",
+      "src": "content/media/photo-352e308ae979.jpg",
+      "alt": "Photo 4 from the winter camp"
     },
     {
       "id": "05",
       "type": "photo",
-      "src": "content/media/photo-242344b7c1b8.jpg",
+      "src": "content/media/photo-eb4f9b4f242d.jpg",
       "alt": "Photo 5 from the winter camp"
     },
     {
       "id": "06",
-      "type": "video",
-      "src": "content/media/video-29a5c12a1236.mp4",
-      "poster": "content/media/video-29a5c12a1236.jpg",
-      "sound": true,
-      "alt": "Video 6 from the winter camp"
+      "type": "photo",
+      "src": "content/media/photo-8c6a2a7cf342.jpg",
+      "alt": "Photo 6 from the winter camp"
     },
     {
       "id": "07",
       "type": "photo",
-      "src": "content/media/photo-9f5e65cf6206.jpg",
+      "src": "content/media/photo-0101659e1fda.jpg",
       "alt": "Photo 7 from the winter camp"
     },
     {
       "id": "08",
-      "type": "video",
-      "src": "content/media/video-e0cb39e50588.mp4",
-      "poster": "content/media/video-e0cb39e50588.jpg",
-      "sound": true,
-      "alt": "Video 8 from the winter camp"
+      "type": "photo",
+      "src": "content/media/photo-ffc6507c3412.jpg",
+      "alt": "Photo 8 from the winter camp"
     },
     {
       "id": "09",
       "type": "photo",
-      "src": "content/media/photo-5ebdf4791ae9.jpg",
+      "src": "content/media/photo-06bfb373e2d4.jpg",
       "alt": "Photo 9 from the winter camp"
     },
     {
       "id": "10",
       "type": "photo",
-      "src": "content/media/photo-2ff7c2d4c8e1.jpg",
+      "src": "content/media/photo-da586fdeea0a.jpg",
       "alt": "Photo 10 from the winter camp"
     },
     {
       "id": "11",
-      "type": "photo",
-      "src": "content/media/photo-9cd63d0055e5.jpg",
-      "alt": "Photo 11 from the winter camp"
+      "type": "video",
+      "src": "content/media/video-6239d3a2313e.mp4",
+      "poster": "content/media/video-6239d3a2313e.jpg",
+      "sound": true,
+      "alt": "Video 11 from the winter camp"
     },
     {
       "id": "12",
-      "type": "video",
-      "src": "content/media/video-539a8f8f5599.mp4",
-      "poster": "content/media/video-539a8f8f5599.jpg",
-      "sound": true,
-      "alt": "Video 12 from the winter camp"
+      "type": "photo",
+      "src": "content/media/photo-242344b7c1b8.jpg",
+      "alt": "Photo 12 from the winter camp"
     },
     {
       "id": "13",
-      "type": "photo",
-      "src": "content/media/photo-d571384a8974.jpg",
-      "alt": "Photo 13 from the winter camp"
+      "type": "video",
+      "src": "content/media/video-d9eb912355c4.mp4",
+      "poster": "content/media/video-d9eb912355c4.jpg",
+      "sound": true,
+      "alt": "Video 13 from the winter camp"
     },
     {
       "id": "14",
       "type": "photo",
-      "src": "content/media/photo-eff2b19db034.jpg",
+      "src": "content/media/photo-5c44d7f3e6ad.jpg",
       "alt": "Photo 14 from the winter camp"
     },
     {
       "id": "15",
       "type": "photo",
-      "src": "content/media/photo-f422feee8952.jpg",
+      "src": "content/media/photo-4f633556b66e.jpg",
       "alt": "Photo 15 from the winter camp"
     },
     {
       "id": "16",
-      "type": "photo",
-      "src": "content/media/photo-64349c9002d6.jpg",
-      "alt": "Photo 16 from the winter camp"
+      "type": "video",
+      "src": "content/media/video-29a5c12a1236.mp4",
+      "poster": "content/media/video-29a5c12a1236.jpg",
+      "sound": true,
+      "alt": "Video 16 from the winter camp"
     },
     {
       "id": "17",
       "type": "photo",
-      "src": "content/media/photo-70a49a507a7d.jpg",
+      "src": "content/media/photo-f5587f0c5b73.jpg",
       "alt": "Photo 17 from the winter camp"
     },
     {
       "id": "18",
       "type": "photo",
-      "src": "content/media/photo-edb9a26f875e.jpg",
+      "src": "content/media/photo-2d6edbc59e90.jpg",
       "alt": "Photo 18 from the winter camp"
     },
     {
       "id": "19",
       "type": "photo",
-      "src": "content/media/photo-6348f0a3609e.jpg",
+      "src": "content/media/photo-6fe9fa6c8347.jpg",
       "alt": "Photo 19 from the winter camp"
     },
     {
       "id": "20",
       "type": "photo",
-      "src": "content/media/photo-ccc96f771980.jpg",
+      "src": "content/media/photo-9daf9e2c4339.jpg",
       "alt": "Photo 20 from the winter camp"
     },
     {
       "id": "21",
       "type": "photo",
-      "src": "content/media/photo-60fbb16e9af4.jpg",
+      "src": "content/media/photo-9f5e65cf6206.jpg",
       "alt": "Photo 21 from the winter camp"
     },
     {
       "id": "22",
-      "type": "photo",
-      "src": "content/media/photo-c50623ebfa95.jpg",
-      "alt": "Photo 22 from the winter camp"
+      "type": "video",
+      "src": "content/media/video-e0cb39e50588.mp4",
+      "poster": "content/media/video-e0cb39e50588.jpg",
+      "sound": true,
+      "alt": "Video 22 from the winter camp"
     },
     {
       "id": "23",
       "type": "photo",
-      "src": "content/media/photo-948abb9da286.jpg",
+      "src": "content/media/photo-237a0b65278c.jpg",
       "alt": "Photo 23 from the winter camp"
     },
     {
       "id": "24",
       "type": "photo",
-      "src": "content/media/photo-27420c0bb396.jpg",
+      "src": "content/media/photo-1e6445f7d14d.jpg",
       "alt": "Photo 24 from the winter camp"
     },
     {
       "id": "25",
-      "type": "video",
-      "src": "content/media/video-526c31b93abf.mp4",
-      "poster": "content/media/video-526c31b93abf.jpg",
-      "sound": true,
-      "alt": "Video 25 from the winter camp"
+      "type": "photo",
+      "src": "content/media/photo-5ebdf4791ae9.jpg",
+      "alt": "Photo 25 from the winter camp"
     },
     {
       "id": "26",
-      "type": "video",
-      "src": "content/media/video-d4f162a20472.mp4",
-      "poster": "content/media/video-d4f162a20472.jpg",
-      "sound": true,
-      "alt": "Video 26 from the winter camp"
+      "type": "photo",
+      "src": "content/media/photo-5bbc7df98ec1.jpg",
+      "alt": "Photo 26 from the winter camp"
     },
     {
       "id": "27",
       "type": "photo",
-      "src": "content/media/photo-8043747554b4.jpg",
+      "src": "content/media/photo-bb0d3fc525c6.jpg",
       "alt": "Photo 27 from the winter camp"
+    },
+    {
+      "id": "28",
+      "type": "photo",
+      "src": "content/media/photo-2ff7c2d4c8e1.jpg",
+      "alt": "Photo 28 from the winter camp"
+    },
+    {
+      "id": "29",
+      "type": "photo",
+      "src": "content/media/photo-9cd63d0055e5.jpg",
+      "alt": "Photo 29 from the winter camp"
+    },
+    {
+      "id": "30",
+      "type": "video",
+      "src": "content/media/video-539a8f8f5599.mp4",
+      "poster": "content/media/video-539a8f8f5599.jpg",
+      "sound": true,
+      "alt": "Video 30 from the winter camp"
+    },
+    {
+      "id": "31",
+      "type": "photo",
+      "src": "content/media/photo-d571384a8974.jpg",
+      "alt": "Photo 31 from the winter camp"
+    },
+    {
+      "id": "32",
+      "type": "photo",
+      "src": "content/media/photo-eff2b19db034.jpg",
+      "alt": "Photo 32 from the winter camp"
+    },
+    {
+      "id": "33",
+      "type": "photo",
+      "src": "content/media/photo-f422feee8952.jpg",
+      "alt": "Photo 33 from the winter camp"
+    },
+    {
+      "id": "34",
+      "type": "photo",
+      "src": "content/media/photo-64349c9002d6.jpg",
+      "alt": "Photo 34 from the winter camp"
+    },
+    {
+      "id": "35",
+      "type": "photo",
+      "src": "content/media/photo-70a49a507a7d.jpg",
+      "alt": "Photo 35 from the winter camp"
+    },
+    {
+      "id": "36",
+      "type": "photo",
+      "src": "content/media/photo-edb9a26f875e.jpg",
+      "alt": "Photo 36 from the winter camp"
+    },
+    {
+      "id": "37",
+      "type": "photo",
+      "src": "content/media/photo-6348f0a3609e.jpg",
+      "alt": "Photo 37 from the winter camp"
+    },
+    {
+      "id": "38",
+      "type": "photo",
+      "src": "content/media/photo-ccc96f771980.jpg",
+      "alt": "Photo 38 from the winter camp"
+    },
+    {
+      "id": "39",
+      "type": "photo",
+      "src": "content/media/photo-60fbb16e9af4.jpg",
+      "alt": "Photo 39 from the winter camp"
+    },
+    {
+      "id": "40",
+      "type": "photo",
+      "src": "content/media/photo-c50623ebfa95.jpg",
+      "alt": "Photo 40 from the winter camp"
+    },
+    {
+      "id": "41",
+      "type": "photo",
+      "src": "content/media/photo-948abb9da286.jpg",
+      "alt": "Photo 41 from the winter camp"
+    },
+    {
+      "id": "42",
+      "type": "photo",
+      "src": "content/media/photo-fcab2084d4b2.jpg",
+      "alt": "Photo 42 from the winter camp"
+    },
+    {
+      "id": "43",
+      "type": "photo",
+      "src": "content/media/photo-6e039ec54181.jpg",
+      "alt": "Photo 43 from the winter camp"
+    },
+    {
+      "id": "44",
+      "type": "photo",
+      "src": "content/media/photo-27420c0bb396.jpg",
+      "alt": "Photo 44 from the winter camp"
+    },
+    {
+      "id": "45",
+      "type": "video",
+      "src": "content/media/video-526c31b93abf.mp4",
+      "poster": "content/media/video-526c31b93abf.jpg",
+      "sound": true,
+      "alt": "Video 45 from the winter camp"
+    },
+    {
+      "id": "46",
+      "type": "video",
+      "src": "content/media/video-d4f162a20472.mp4",
+      "poster": "content/media/video-d4f162a20472.jpg",
+      "sound": true,
+      "alt": "Video 46 from the winter camp"
+    },
+    {
+      "id": "47",
+      "type": "photo",
+      "src": "content/media/photo-0abc148ba9cc.jpg",
+      "alt": "Photo 47 from the winter camp"
+    },
+    {
+      "id": "48",
+      "type": "photo",
+      "src": "content/media/photo-b01465f6108f.jpg",
+      "alt": "Photo 48 from the winter camp"
+    },
+    {
+      "id": "49",
+      "type": "photo",
+      "src": "content/media/photo-7e905fccb29b.jpg",
+      "alt": "Photo 49 from the winter camp"
+    },
+    {
+      "id": "50",
+      "type": "photo",
+      "src": "content/media/photo-cca647d3a7cd.jpg",
+      "alt": "Photo 50 from the winter camp"
+    },
+    {
+      "id": "51",
+      "type": "photo",
+      "src": "content/media/photo-82dd5ca1e420.jpg",
+      "alt": "Photo 51 from the winter camp"
+    },
+    {
+      "id": "52",
+      "type": "photo",
+      "src": "content/media/photo-8043747554b4.jpg",
+      "alt": "Photo 52 from the winter camp"
     }
   ],
   "thanks": "Thank you, Group 3. Hope we can meet again.",
