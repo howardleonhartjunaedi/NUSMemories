@@ -134,7 +134,7 @@ export class Museum {
     Object.assign(this, { camera, renderer, effects: new Effects(treeGrains), onHint, onDone, memories });
     this.count = memories.length; this.group = new THREE.Group(); this.group.visible = false; scene.add(this.group);
     this.at = 0; this.glide = 0; this.speed = 0; this.dragged = 0; // picture in the middle, where the wall really is, its speed, and the hand's pull
-    this.quiet = true; // videos start silent. Once sound is switched on, the next ones have it too
+    this.quiet = false; // videos start by themselves with their sound. Once it is switched off, the next ones stay silent too
     this.seen = new Set(); this.show = 0; this.hover = null;
     this.age = this.still = this.linger = this.lead = 0; // lead: the goal, softened, so every move starts gently
     this.position = new THREE.Vector3(); this.facing = new THREE.Quaternion();
