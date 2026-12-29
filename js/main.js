@@ -427,6 +427,7 @@ for (const thing of [grains, tree, title]) for (const name in thing) if (ArrayBu
 // --- Debug page: ?tune ---
 if (query.has('tune')) {
   const { startTuning } = await import('./tune.js');
+  addEventListener('pointerdown', () => music.start(), { once: true }); // there is no Start here, and browsers want a click before any sound
   startTuning({ museum, camera: startCamera, slow: (share) => { tempo = share; }, go(place) { // 0 to 8: a step of the tree. 9: gallery. 10: ending
     if (mode === 'between') return;
     if (!story.begun) { story.begin(); startButton.classList.add('gone'); startButton.disabled = true; }

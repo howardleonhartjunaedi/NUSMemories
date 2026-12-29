@@ -1,5 +1,5 @@
 // The song: fades in softly at Start, steps back while a video with sound plays, and fades away at the end.
-const FULL = 0.62, BEHIND = 0.2;                     // loudness, 0 to 1
+const FULL = 0.2, BEHIND = 0.05;                     // loudness, 0 to 1
 const IN = 5, BACK = 0.9, UP = 2, AWAY = 9, MUTE = 0.3; // seconds for each change
 
 export class Music {
