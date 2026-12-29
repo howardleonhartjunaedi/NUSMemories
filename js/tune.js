@@ -5,7 +5,7 @@ const GROUPS = [
   ['Distance', [['stand', 'Distance from the pictures', 7, 16, 0.1], ['gap', 'Space between pictures', 0, 1.5, 0.02], ['ring', 'Size of the ring', 4.5, 14, 0.1]]],
   ['Distortion', [['circle', 'Circle bend', -0.8, 2, 0.02], ['glass', 'Glass: bend', 0, 2.5, 0.05], ['ripple', 'Glass: waves', 0, 3, 0.05], ['lens', 'Lens: bend (− out, + in)', -1.5, 0.6, 0.01], ['defocus', 'Lens: out of focus', 0, 14, 0.5], ['fringe', 'Colour split', 0, 8, 0.1], ['wave', 'Moving wave: strength', 0, 3, 0.05], ['waves', 'Moving wave: speed', 0, 4, 0.05]]],
   ['Motion blur', [['blur', 'Amount', 0, 0.05, 0.001], ['edges', 'Only at the screen edges', 0, 1, 0.05]]],
-  ['Movement', [['parallax', 'Parallax', 0, 2.5, 0.05], ['speed', 'Swipe speed', 4, 18, 0.5], ['magnet', 'Magnetic pull', 0, 3.5, 0.1], ['inertia', 'Inertia: how far a throw runs', 0, 2.5, 0.05], ['swing', 'Swing of the pictures', 0, 2.5, 0.05]]],
+  ['Movement', [['parallax', 'Parallax', 0, 2.5, 0.05], ['speed', 'Swipe speed', 4, 18, 0.5], ['magnet', 'Magnetic pull', 0, 3.5, 0.1], ['inertia', 'Inertia: how far a throw runs', 0, 2.5, 0.05], ['swing', 'Swing of the pictures', 0, 2.5, 0.05], ['rest', 'Moves on by itself after (seconds, 0: never)', 0, 10, 0.5]]],
   ['Light', [['side', 'Brightness at the sides', 0.3, 1, 0.01], ['backlight', 'Light behind the picture', 0, 1, 0.02], ['corner', 'Round corners', 0, 0.6, 0.01]]],
 ];
 const PLACES = ['Title', 'Ground', 'Tree', 'Star', 'Lights', 'Gifts', 'Reindeer', 'Snow', 'Finished tree', 'Gallery', 'Ending'];

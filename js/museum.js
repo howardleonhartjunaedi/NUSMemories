@@ -241,7 +241,7 @@ export class Museum {
     this.active = true; this.group.visible = true; this.at = this.glide = this.lead = this.speed = this.dragged = 0; this.pulling = this.scrolling = false; this.seen.clear();
     for (const i of this.items) i.formed = 0;
     this.effects.clear();
-    this.age = this.linger = this.still = 0; this.finished = this.touched = false; this.rim.ready = false; this.rim.calm = 0;
+    this.age = this.linger = this.still = this.waited = 0; this.finished = this.touched = false; this.rim.ready = false; this.rim.calm = 0;
   }
   leave() { this.active = false; this.flight = null; this.effects.stop(); this.hideFlat(); this.arrows.forEach((b) => b.classList.remove('on')); }
 
@@ -297,7 +297,7 @@ export class Museum {
   // --- A video plays in the page itself, laid exactly over the middle picture ---
   showFlat(item) {
     this.flat = item; const { memory } = item, node = document.createElement('video');
-    node.muted = this.quiet || Boolean(this.silent); node.loop = true; node.playsInline = true;
+    node.muted = this.quiet || Boolean(this.silent); node.loop = !(LOOK.rest > 0); node.playsInline = true;
     node.setAttribute('aria-label', memory.alt || memory.title || `Video ${item.index + 1}`); this.play(node, item);
     this.element.replaceChildren(node); // its still picture in the ring shows until the film is ready, then the film fades in over it
     node.addEventListener('playing', () => { if (this.video === node && this.flat) this.element.classList.add('on'); }, { once: true });
@@ -454,6 +454,12 @@ export class Museum {
       const w = item.w * pixel, h = item.h * pixel;
       Object.assign(this.element.style, { left: `${(innerWidth - w) / 2 + slideX}px`, top: `${(innerHeight - h) / 2 + slideY}px`, width: `${w}px`, height: `${h}px`, borderRadius: `${LOOK.corner * pixel}px` });
     }
+
+    // The tour goes on by itself. Holding, throwing or pointing at an arrow comes first, and starts the wait again. A video plays to its end
+    // before its wait begins. One that the visitor has stopped stays.
+    const film = item.memory.type === 'video' && item.memory.src, shown = this.flat === item, over = !film || (shown && (!this.video || this.video.ended)); // no video although it is shown: it could not be played
+    this.waited = this.active && LOOK.rest > 0 && !calm && ready && settled && !side && !this.finished && !this.effects.now && !this.effects.waiting(item) && this.arrive >= 1 && over ? (this.waited ?? 0) + dt : 0;
+    if (this.waited >= LOOK.rest && this.waited > 0) { const touched = this.touched; this.waited = 0; this.swipe(-1); this.touched = touched; } // after the last unseen picture this begins the ending
 
     // A picture has been seen once it has rested in the middle for a moment.
     if (this.active && this.age > 2 && this.still > 0.7 && ready && !this.seen.has(item.index)) { this.seen.add(item.index); this.spoken.textContent = `${[`${item.index + 1} of ${this.count}`, item.memory.title, item.memory.description].filter(Boolean).join('. ')}`; }

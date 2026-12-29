@@ -12,6 +12,7 @@ export const DEFAULTS = {
   blur: 0.011, edges: 1,                   // motion blur: seconds of movement it covers, and whether it stays at the edges of the screen (1) or is everywhere (0)
   parallax: 1, speed: 10,                  // how far the view follows the hand or mouse, and how quickly a swipe arrives
   magnet: 1,                               // how strongly each picture holds the ring and pulls it in. 0: glides evenly
+  rest: 2,                                 // the gallery moves on by itself: seconds a photo stays, and the wait after a video has ended. 0: it waits for the visitor
   inertia: 1, swing: 1,                    // how far the ring runs on after a throw, and how much the pictures swing when it speeds up or stops
   side: 0.67, backlight: 0.1, corner: 0.16, // brightness of the pictures at the side, light the middle picture throws behind itself, and round corners
 };
