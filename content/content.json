@@ -7,113 +7,176 @@
     {
       "id": "01",
       "type": "photo",
-      "src": null,
-      "title": "Title 01",
-      "date": "",
-      "description": "A short line about this memory.",
-      "alt": ""
+      "src": "content/media/photo-db4fd49fe98e.jpg",
+      "alt": "Photo 1 from the winter camp"
     },
     {
       "id": "02",
       "type": "photo",
-      "src": null,
-      "title": "Title 02",
-      "date": "",
-      "description": "A short line about this memory.",
-      "alt": ""
+      "src": "content/media/photo-06bfb373e2d4.jpg",
+      "alt": "Photo 2 from the winter camp"
     },
     {
       "id": "03",
       "type": "photo",
-      "src": null,
-      "title": "Title 03",
-      "date": "",
-      "description": "A short line about this memory.",
-      "alt": ""
+      "src": "content/media/photo-da586fdeea0a.jpg",
+      "alt": "Photo 3 from the winter camp"
     },
     {
       "id": "04",
-      "type": "photo",
-      "src": null,
-      "title": "Title 04",
-      "date": "",
-      "description": "A short line about this memory.",
-      "alt": ""
+      "type": "video",
+      "src": "content/media/video-6239d3a2313e.mp4",
+      "poster": "content/media/video-6239d3a2313e.jpg",
+      "sound": true,
+      "alt": "Video 4 from the winter camp"
     },
     {
       "id": "05",
       "type": "photo",
-      "src": null,
-      "title": "Title 05",
-      "date": "",
-      "description": "A short line about this memory.",
-      "alt": ""
+      "src": "content/media/photo-242344b7c1b8.jpg",
+      "alt": "Photo 5 from the winter camp"
     },
     {
       "id": "06",
-      "type": "photo",
-      "src": null,
-      "title": "Title 06",
-      "date": "",
-      "description": "A short line about this memory.",
-      "alt": ""
+      "type": "video",
+      "src": "content/media/video-29a5c12a1236.mp4",
+      "poster": "content/media/video-29a5c12a1236.jpg",
+      "sound": true,
+      "alt": "Video 6 from the winter camp"
     },
     {
       "id": "07",
       "type": "photo",
-      "src": null,
-      "title": "Title 07",
-      "date": "",
-      "description": "A short line about this memory.",
-      "alt": ""
+      "src": "content/media/photo-9f5e65cf6206.jpg",
+      "alt": "Photo 7 from the winter camp"
     },
     {
       "id": "08",
-      "type": "photo",
-      "src": null,
-      "title": "Title 08",
-      "date": "",
-      "description": "A short line about this memory.",
-      "alt": ""
+      "type": "video",
+      "src": "content/media/video-e0cb39e50588.mp4",
+      "poster": "content/media/video-e0cb39e50588.jpg",
+      "sound": true,
+      "alt": "Video 8 from the winter camp"
     },
     {
       "id": "09",
       "type": "photo",
-      "src": null,
-      "title": "Title 09",
-      "date": "",
-      "description": "A short line about this memory.",
-      "alt": ""
+      "src": "content/media/photo-5ebdf4791ae9.jpg",
+      "alt": "Photo 9 from the winter camp"
     },
     {
       "id": "10",
-      "type": "video",
-      "src": null,
-      "poster": null,
-      "title": "Title 10",
-      "date": "",
-      "description": "A short line about this memory.",
-      "alt": ""
+      "type": "photo",
+      "src": "content/media/photo-2ff7c2d4c8e1.jpg",
+      "alt": "Photo 10 from the winter camp"
     },
     {
       "id": "11",
-      "type": "video",
-      "src": null,
-      "poster": null,
-      "title": "Title 11",
-      "date": "",
-      "description": "A short line about this memory.",
-      "alt": ""
+      "type": "photo",
+      "src": "content/media/photo-9cd63d0055e5.jpg",
+      "alt": "Photo 11 from the winter camp"
     },
     {
       "id": "12",
       "type": "video",
-      "src": null,
-      "poster": null,
-      "title": "Title 12",
-      "date": "",
-      "description": "A short line about this memory.",
-      "alt": ""
+      "src": "content/media/video-539a8f8f5599.mp4",
+      "poster": "content/media/video-539a8f8f5599.jpg",
+      "sound": true,
+      "alt": "Video 12 from the winter camp"
+    },
+    {
+      "id": "13",
+      "type": "photo",
+      "src": "content/media/photo-d571384a8974.jpg",
+      "alt": "Photo 13 from the winter camp"
+    },
+    {
+      "id": "14",
+      "type": "photo",
+      "src": "content/media/photo-eff2b19db034.jpg",
+      "alt": "Photo 14 from the winter camp"
+    },
+    {
+      "id": "15",
+      "type": "photo",
+      "src": "content/media/photo-f422feee8952.jpg",
+      "alt": "Photo 15 from the winter camp"
+    },
+    {
+      "id": "16",
+      "type": "photo",
+      "src": "content/media/photo-64349c9002d6.jpg",
+      "alt": "Photo 16 from the winter camp"
+    },
+    {
+      "id": "17",
+      "type": "photo",
+      "src": "content/media/photo-70a49a507a7d.jpg",
+      "alt": "Photo 17 from the winter camp"
+    },
+    {
+      "id": "18",
+      "type": "photo",
+      "src": "content/media/photo-edb9a26f875e.jpg",
+      "alt": "Photo 18 from the winter camp"
+    },
+    {
+      "id": "19",
+      "type": "photo",
+      "src": "content/media/photo-6348f0a3609e.jpg",
+      "alt": "Photo 19 from the winter camp"
+    },
+    {
+      "id": "20",
+      "type": "photo",
+      "src": "content/media/photo-ccc96f771980.jpg",
+      "alt": "Photo 20 from the winter camp"
+    },
+    {
+      "id": "21",
+      "type": "photo",
+      "src": "content/media/photo-60fbb16e9af4.jpg",
+      "alt": "Photo 21 from the winter camp"
+    },
+    {
+      "id": "22",
+      "type": "photo",
+      "src": "content/media/photo-c50623ebfa95.jpg",
+      "alt": "Photo 22 from the winter camp"
+    },
+    {
+      "id": "23",
+      "type": "photo",
+      "src": "content/media/photo-948abb9da286.jpg",
+      "alt": "Photo 23 from the winter camp"
+    },
+    {
+      "id": "24",
+      "type": "photo",
+      "src": "content/media/photo-27420c0bb396.jpg",
+      "alt": "Photo 24 from the winter camp"
+    },
+    {
+      "id": "25",
+      "type": "video",
+      "src": "content/media/video-526c31b93abf.mp4",
+      "poster": "content/media/video-526c31b93abf.jpg",
+      "sound": true,
+      "alt": "Video 25 from the winter camp"
+    },
+    {
+      "id": "26",
+      "type": "video",
+      "src": "content/media/video-d4f162a20472.mp4",
+      "poster": "content/media/video-d4f162a20472.jpg",
+      "sound": true,
+      "alt": "Video 26 from the winter camp"
+    },
+    {
+      "id": "27",
+      "type": "photo",
+      "src": "content/media/photo-8043747554b4.jpg",
+      "alt": "Photo 27 from the winter camp"
     }
   ],
   "thanks": "Thank you, Group 3. Hope we can meet again.",
